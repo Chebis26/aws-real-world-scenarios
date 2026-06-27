@@ -1,0 +1,16 @@
+﻿.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.json
+!scenario-*/docs/*.json
+!scenario-*/k8s/*.json
+.DS_Store
+Thumbs.db
